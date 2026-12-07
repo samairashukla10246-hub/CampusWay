@@ -41,7 +41,7 @@ services:
         destination: /index.html
     envVars:
       - key: VITE_API_BASE_URL
-        value: https://campusway-api.onrender.com
+       https://campusway-api-ns8o.onrender.com
 
 databases:
   - name: campusway-db
