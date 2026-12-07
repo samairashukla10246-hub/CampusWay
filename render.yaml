@@ -21,7 +21,7 @@ services:
           name: campusway-db
           property: connectionString
       - key: CORS_ORIGINS
-        value: https://campusway-web.onrender.com
+       value: https://campusway-web-sh86.onrender.com
       - key: SEED_DEMO_DATA
         value: "true"
       - key: WALKING_SPEED_MPS
