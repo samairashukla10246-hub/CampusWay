@@ -1,0 +1,4 @@
+id,name,category,description,latitude,longitude,aliases,building,floor,room,opening_hours,wheelchair_accessible,status,source,license,data_status,is_popular
+sample-gate,North Visitor Gate,entrance,Pedestrian entrance gate,28.5441,77.1912,Gate 2;Visitor Entry,Gatehouse,Ground,Desk 1,24/7,true,active,Campus Estates Survey,CC-BY-4.0,verified,true
+sample-lib,Central Research Library,library,Main reference and study hall,28.5450,77.1926,Central Library;Reading Hall,Library Complex,All Floors,Hall A,08:00-23:00,true,active,Campus Estates Survey,CC-BY-4.0,verified,true
+sample-aud,Convocation Auditorium,academic,Main assembly hall,28.5458,77.1934,Main Audi,Academic Center,Ground,A-100,09:00-20:00,true,active,Campus Estates Survey,CC-BY-4.0,verified,true

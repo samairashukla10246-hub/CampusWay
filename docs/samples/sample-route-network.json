@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "n-gate",
+      "latitude": 28.5441,
+      "longitude": 77.1912,
+      "label": "North Visitor Gate",
+      "wheelchair_accessible": true
+    },
+    {
+      "id": "n-lib",
+      "latitude": 28.5450,
+      "longitude": 77.1926,
+      "label": "Central Research Library Plaza",
+      "wheelchair_accessible": true
+    },
+    {
+      "id": "n-aud",
+      "latitude": 28.5458,
+      "longitude": 77.1934,
+      "label": "Convocation Auditorium Forecourt",
+      "wheelchair_accessible": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-gate-lib",
+      "from_node": "n-gate",
+      "to_node": "n-lib",
+      "bidirectional": true,
+      "wheelchair_accessible": true,
+      "surface_type": "paved",
+      "instruction_hint": "Walk northeast along Main Campus Avenue to Library Plaza"
+    },
+    {
+      "id": "e-lib-aud",
+      "from_node": "n-lib",
+      "to_node": "n-aud",
+      "bidirectional": true,
+      "wheelchair_accessible": true,
+      "surface_type": "paved",
+      "instruction_hint": "Continue northeast past Library Plaza to Convocation Auditorium"
+    }
+  ]
+}

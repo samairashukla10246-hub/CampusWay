@@ -1,0 +1,1 @@
+"""CampusWay FastAPI Backend Package."""
